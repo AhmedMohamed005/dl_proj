@@ -1,0 +1,734 @@
+{
+  "dataset": "Dhad",
+  "source_url": "https://github.com/daadturki1/Dhad",
+  "source_revision": "0ecae74733fe14345ae8ffd5a6d5b675557b4550",
+  "raw_counts": {
+    "train": 25545,
+    "val": 10310,
+    "test": 10333
+  },
+  "retained_counts": {
+    "train": 25532,
+    "val": 10308,
+    "test": 10333
+  },
+  "class_counts": {
+    "train": {
+      "0": 826,
+      "1": 1109,
+      "2": 977,
+      "3": 1040,
+      "4": 971,
+      "5": 1151,
+      "6": 659,
+      "7": 557,
+      "8": 549,
+      "9": 537,
+      "10": 565,
+      "11": 696,
+      "12": 782,
+      "13": 597,
+      "14": 1061,
+      "15": 1155,
+      "16": 1131,
+      "17": 1093,
+      "18": 599,
+      "19": 876,
+      "20": 1005,
+      "21": 1211,
+      "22": 710,
+      "23": 1173,
+      "24": 1147,
+      "25": 1308,
+      "26": 522,
+      "27": 681,
+      "28": 844
+    },
+    "val": {
+      "0": 573,
+      "1": 379,
+      "2": 383,
+      "3": 346,
+      "4": 378,
+      "5": 384,
+      "6": 373,
+      "7": 186,
+      "8": 183,
+      "9": 179,
+      "10": 188,
+      "11": 369,
+      "12": 375,
+      "13": 341,
+      "14": 370,
+      "15": 385,
+      "16": 377,
+      "17": 381,
+      "18": 402,
+      "19": 414,
+      "20": 406,
+      "21": 402,
+      "22": 402,
+      "23": 391,
+      "24": 382,
+      "25": 436,
+      "26": 174,
+      "27": 380,
+      "28": 369
+    },
+    "test": {
+      "0": 575,
+      "1": 381,
+      "2": 384,
+      "3": 348,
+      "4": 379,
+      "5": 385,
+      "6": 375,
+      "7": 187,
+      "8": 183,
+      "9": 181,
+      "10": 190,
+      "11": 369,
+      "12": 376,
+      "13": 343,
+      "14": 371,
+      "15": 385,
+      "16": 378,
+      "17": 382,
+      "18": 403,
+      "19": 406,
+      "20": 406,
+      "21": 405,
+      "22": 403,
+      "23": 391,
+      "24": 384,
+      "25": 436,
+      "26": 175,
+      "27": 382,
+      "28": 370
+    }
+  },
+  "unreadable_images": 0,
+  "raw_image_shape": [
+    32,
+    32,
+    3
+  ],
+  "images_with_identical_rgb_channels": 46188,
+  "preprocessing": {
+    "image_shape": [
+      32,
+      32,
+      1
+    ],
+    "color_mode": "L",
+    "dtype": "float32",
+    "divide_by": 255.0,
+    "resize": false,
+    "invert": false,
+    "augmentation": false
+  },
+  "deduplication": {
+    "comparison": "SHA-256 of decoded 32 × 32 grayscale pixel bytes",
+    "split_priority_highest_first": [
+      "test",
+      "val",
+      "train"
+    ],
+    "within_split_duplicates_retained": true,
+    "exact_duplicate_group_count": 46,
+    "original_cross_split_group_count": 15,
+    "retained_cross_split_group_count": 0,
+    "groups": [
+      {
+        "sha256": "9715109afd13d5fdfb0204ce2116d2532401f7b6bd8eac734d4f3ad80d569287",
+        "retained_split": "train",
+        "paths": [
+          "train/2-baa/baa1876.png",
+          "train/2-baa/baa1877.png"
+        ]
+      },
+      {
+        "sha256": "4bb0f6c2dd43cb0874cd88f37f04ffcfc2ac07aa21462cfc306f00fb9a7bc1a2",
+        "retained_split": "test",
+        "paths": [
+          "train/5-jeem/jeem1962.png",
+          "test/5-jeem/jeem1963.png"
+        ]
+      },
+      {
+        "sha256": "03645628d0f0e3223976054906e758b21ac3aa905118d9804c1278c7dab029c1",
+        "retained_split": "test",
+        "paths": [
+          "train/6-h_aa/haa1954.png",
+          "test/6-h_aa/haa1955.png"
+        ]
+      },
+      {
+        "sha256": "5ab9529bb2609386952de80263551bd5eb24c602877c25fcc7880b17b3c5bf4d",
+        "retained_split": "val",
+        "paths": [
+          "train/7-khaa/khaa1903.png",
+          "val/7-khaa/khaa1901.png"
+        ]
+      },
+      {
+        "sha256": "795d91de4bd610f36b381002f3f8cf1115bdddfcfeb9402a1a707d30c12f4ee2",
+        "retained_split": "test",
+        "paths": [
+          "train/8-dal/dal948.png",
+          "test/8-dal/dal946.png"
+        ]
+      },
+      {
+        "sha256": "b5f52c1784b024c18c8719cf1b05c48f67d8b1bb6406bfd60bbc8a86ab1b51dd",
+        "retained_split": "test",
+        "paths": [
+          "train/10-raa/raa932.png",
+          "test/10-raa/raa930.png"
+        ]
+      },
+      {
+        "sha256": "f93b9e206cd4a7516aab8d252eadf8216356363f20851dba01bfad0a79404b65",
+        "retained_split": "val",
+        "paths": [
+          "train/11-zeyn/zeyn924.png",
+          "val/11-zeyn/zeyn923.png"
+        ]
+      },
+      {
+        "sha256": "3ae0dfa9fdee12b40652f1b9053c86b41ba205b3e47fd8065a9cfc49c1e4c11c",
+        "retained_split": "val",
+        "paths": [
+          "train/13-sheen/sheen1854.png",
+          "val/13-sheen/sheen1856.png"
+        ]
+      },
+      {
+        "sha256": "99c2b4b79fb399cb57bfb6125f73fa5da768a861ffcb4ac2c23446c1db708922",
+        "retained_split": "val",
+        "paths": [
+          "train/13-sheen/sheen1857.png",
+          "val/13-sheen/sheen1855.png"
+        ]
+      },
+      {
+        "sha256": "2815dedf7b1880266d2aca927f5e35caba1f0b9bf91eab3bbbffe384e8980208",
+        "retained_split": "test",
+        "paths": [
+          "train/14-sad/sad1686.png",
+          "test/14-sad/sad1688.png"
+        ]
+      },
+      {
+        "sha256": "fc1d2589f3aadfe3bea0833909dddc8c120d7fd8d2191dc9e96831d8bbac21c0",
+        "retained_split": "train",
+        "paths": [
+          "train/15-dhad/dhad1827.png",
+          "train/15-dhad/dhad1829.png"
+        ]
+      },
+      {
+        "sha256": "c5a52b879d52f66d87861151fe7353d08c01f1d3b2301de63cf91c7391992949",
+        "retained_split": "train",
+        "paths": [
+          "train/16-t_aa/t_aa1904.png",
+          "train/16-t_aa/t_aa1906.png"
+        ]
+      },
+      {
+        "sha256": "b723119621c03a2b40d31e6ffd65c75d6cb2bdb460fc8d69801d3594baafc117",
+        "retained_split": "train",
+        "paths": [
+          "train/17-th_aa/thaa1862.png",
+          "train/17-th_aa/thaa1864.png"
+        ]
+      },
+      {
+        "sha256": "0a6415876a1eb57db1557600acd212d453b83b5bcfaaa83c8434fabd6daae6da",
+        "retained_split": "train",
+        "paths": [
+          "train/17-th_aa/thaa1863.png",
+          "train/17-th_aa/thaa1865.png"
+        ]
+      },
+      {
+        "sha256": "629d909cb3534a2b9ca229076a02bae9474d177186e15543118870c4c7845143",
+        "retained_split": "train",
+        "paths": [
+          "train/18-ayen/ayen1888.png",
+          "train/18-ayen/ayen1890.png"
+        ]
+      },
+      {
+        "sha256": "b4226bc9160027064cf5dcfc8331cd47a9ec998b473782632f654fadffae1e7b",
+        "retained_split": "train",
+        "paths": [
+          "train/18-ayen/ayen1889.png",
+          "train/18-ayen/ayen1891.png"
+        ]
+      },
+      {
+        "sha256": "be25790ede6570e111c56645326ae10ce15f5f4090b4e8a432a786ce4d5f97db",
+        "retained_split": "test",
+        "paths": [
+          "train/19-ghayen/ghayen1991.png",
+          "test/19-ghayen/ghayen1990.png"
+        ]
+      },
+      {
+        "sha256": "79a20b22ce1d7d01891e1a76c924a0ce4120c390e28690baceda82507a6fa475",
+        "retained_split": "test",
+        "paths": [
+          "train/20-faa/faa2005.png",
+          "test/20-faa/faa2007.png"
+        ]
+      },
+      {
+        "sha256": "2359d703646aeafad2c59708d32f68417581c729160d266e619cce101a8959fe",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa887(1).png",
+          "train/20-faa/faa887.png"
+        ]
+      },
+      {
+        "sha256": "6c3a355b8578ba7f1de81d97b497c02a8e1feef50f32149cb00467065e820fee",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa888(1).png",
+          "train/20-faa/faa888.png"
+        ]
+      },
+      {
+        "sha256": "4405c4c8f7686da6d6fe41063a11632ef6cc7f8e7721c8f33b371c146b737d6f",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa89(1).png",
+          "train/20-faa/faa89.png"
+        ]
+      },
+      {
+        "sha256": "c4121419575d582330f3c49187874ba5ba3d3f4727ac7da57dc3464d6823e337",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa890(1).png",
+          "train/20-faa/faa890.png"
+        ]
+      },
+      {
+        "sha256": "2670e6f5bc6e869f5cee71793bfdaae819b3c3ba408dabc1c25675b0667356d1",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa892(1).png",
+          "train/20-faa/faa892.png"
+        ]
+      },
+      {
+        "sha256": "27d8f7011d61fd8a42a5f27e4439fa6ebb4fe79815516f2cc39d443f0969c218",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa893(1).png",
+          "train/20-faa/faa893.png"
+        ]
+      },
+      {
+        "sha256": "d961001b8dac2b1664e78c78a3ce6c807048ed6253a5d90be4dd170b86fcf56b",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa896(1).png",
+          "train/20-faa/faa896.png"
+        ]
+      },
+      {
+        "sha256": "f5195d080daeb998d3b8ab8436d1e17412996bb8a8b6a454de76bd5177c71096",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa90(1).png",
+          "train/20-faa/faa90.png"
+        ]
+      },
+      {
+        "sha256": "2e4b43b391ef8f72f698b1d85ff84fe2fa60d6acd29d05e163cb13b394b74b17",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa901(1).png",
+          "train/20-faa/faa901.png"
+        ]
+      },
+      {
+        "sha256": "60bee824c7641ce1a75af8ed780cf07bca5e11bbf5ece4d4a4232d532cc401f2",
+        "retained_split": "train",
+        "paths": [
+          "train/20-faa/faa902(1).png",
+          "train/20-faa/faa902.png"
+        ]
+      },
+      {
+        "sha256": "ab1492159b7162f09c90fa500b6622cd3f87868866ef45d95f8d1368f26c7860",
+        "retained_split": "val",
+        "paths": [
+          "train/21-ghaf/ghaf2007.png",
+          "val/21-ghaf/ghaf2009.png"
+        ]
+      },
+      {
+        "sha256": "39280fdb4c30ec5562c90bb023e1cae73cb561c41da67d0deab6ef43552bf164",
+        "retained_split": "train",
+        "paths": [
+          "train/25-noon/noon1893.png",
+          "train/25-noon/noon1895.png"
+        ]
+      },
+      {
+        "sha256": "a20423183b08dafc17f25088073667fc2230e686d1e40f2b407b9c4712fa5a7e",
+        "retained_split": "val",
+        "paths": [
+          "train/27-waw/waw976.png",
+          "val/27-waw/waw978.png"
+        ]
+      },
+      {
+        "sha256": "74c2cfe2c6a95c236e9f991753a11226310cb2491400c9182d9161e4148ad594",
+        "retained_split": "test",
+        "paths": [
+          "val/3-taa/taa1899.png",
+          "test/3-taa/taa1901.png"
+        ]
+      },
+      {
+        "sha256": "9cb821c7a569b30451285503b1b5291c2ae4842cab1aeb9822734a1684d9a26e",
+        "retained_split": "val",
+        "paths": [
+          "val/8-dal/dal947.png",
+          "val/8-dal/dal949.png"
+        ]
+      },
+      {
+        "sha256": "5a985ec15308e5ec722ac483e1606d70fb1a6976518400111e6930da4e59a85a",
+        "retained_split": "val",
+        "paths": [
+          "val/10-raa/raa929.png",
+          "val/10-raa/raa931.png"
+        ]
+      },
+      {
+        "sha256": "b982a674daba192ef2cbbff2c7be887001f6671f99864a0dec04d0b8f8b239d0",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1797(1).png",
+          "val/20-faa/faa1797.png"
+        ]
+      },
+      {
+        "sha256": "2a49ce3d8cda2d650ae87fc0636581f10a58240a6b6f2ad0e0622fa6e45a8cf9",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1801(1).png",
+          "val/20-faa/faa1801.png"
+        ]
+      },
+      {
+        "sha256": "7a1bfc9368a83c76fba3d8bae737f11b140813e283a2692ebb4535fec3cac519",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1804(1).png",
+          "val/20-faa/faa1804.png"
+        ]
+      },
+      {
+        "sha256": "27b037219270eee606d5b9309adf618cc33bc88fdccb0caf69e6bb6fe5e6b77b",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1805(1).png",
+          "val/20-faa/faa1805.png"
+        ]
+      },
+      {
+        "sha256": "49de671352d273b800baae6caa2ca9b277daea71f1788fc57f7950c22a4123a3",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1811(1).png",
+          "val/20-faa/faa1811.png"
+        ]
+      },
+      {
+        "sha256": "108ce6fe04ae9450eaaa3d576f022e002d3ee12e0a7cc3442c0de74602507b01",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1815(1).png",
+          "val/20-faa/faa1815.png"
+        ]
+      },
+      {
+        "sha256": "1221394611e5393fb42069df8a9c9ec29772d7fb753e3d9bda540a951caeba43",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1816(1).png",
+          "val/20-faa/faa1816.png"
+        ]
+      },
+      {
+        "sha256": "2bf4ff797d01bb837520edc6f623aa828a874eeeb6a53a90c23de5b18f29110c",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1817(1).png",
+          "val/20-faa/faa1817.png"
+        ]
+      },
+      {
+        "sha256": "db806669c78203a47de1dd99a562af97426559e1c1d2005b20ab1b5108800c28",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1823(1).png",
+          "val/20-faa/faa1823.png"
+        ]
+      },
+      {
+        "sha256": "52ae3a82ab85698c73782d135411b047f8f8307e1c7b7247287b1a1b82890138",
+        "retained_split": "val",
+        "paths": [
+          "val/20-faa/faa1830(1).png",
+          "val/20-faa/faa1830.png"
+        ]
+      },
+      {
+        "sha256": "b9e52330895a0e1cf1f55eadbce61e1d04f6abf412c66e56db6b092e7dc7d5ad",
+        "retained_split": "test",
+        "paths": [
+          "val/22-kaf/kaf2005.png",
+          "test/22-kaf/kaf2003.png"
+        ]
+      },
+      {
+        "sha256": "1bab00910c445d091569386a136793db4ab97b2333cb53bb3ffce726541735e8",
+        "retained_split": "test",
+        "paths": [
+          "test/23-lam/lam1998.png",
+          "test/23-lam/lam2000.png"
+        ]
+      }
+    ]
+  },
+  "batch_checks": {
+    "train": {
+      "image_shape": [
+        16,
+        32,
+        32,
+        1
+      ],
+      "image_dtype": "float32",
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "label_shape": [
+        16
+      ],
+      "label_dtype": "int64",
+      "sample_paths": [
+        "train/1-alif/alif1001.png",
+        "train/2-baa/baa100.png",
+        "train/3-taa/taa100.png",
+        "train/5-jeem/jeem100.png",
+        "train/7-khaa/khaa1013.png",
+        "train/9-thal/thal10.png",
+        "train/11-zeyn/zeyn10.png",
+        "train/13-sheen/sheen100.png",
+        "train/15-dhad/dhad100.png",
+        "train/17-th_aa/thaa100.png",
+        "train/19-ghayen/ghayen100.png",
+        "train/21-ghaf/ghaf1005.png",
+        "train/23-lam/lam100.png",
+        "train/25-noon/noon100.png",
+        "train/27-waw/waw100.png",
+        "train/29-hamzah/hamzah100.png"
+      ]
+    },
+    "val": {
+      "image_shape": [
+        16,
+        32,
+        32,
+        1
+      ],
+      "image_dtype": "float32",
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "label_shape": [
+        16
+      ],
+      "label_dtype": "int64",
+      "sample_paths": [
+        "val/1-alif/alif1002.png",
+        "val/2-baa/baa1.png",
+        "val/3-taa/taa1.png",
+        "val/5-jeem/jeem1.png",
+        "val/7-khaa/khaa1.png",
+        "val/9-thal/thal1.png",
+        "val/11-zeyn/zeyn1.png",
+        "val/13-sheen/sheen1.png",
+        "val/15-dhad/dhad1.png",
+        "val/17-th_aa/thaa1.png",
+        "val/19-ghayen/ghayen1.png",
+        "val/21-ghaf/ghaf1.png",
+        "val/23-lam/lam1.png",
+        "val/25-noon/noon1.png",
+        "val/27-waw/waw1.png",
+        "val/29-hamzah/hamzah1.png"
+      ]
+    },
+    "test": {
+      "image_shape": [
+        16,
+        32,
+        32,
+        1
+      ],
+      "image_dtype": "float32",
+      "pixel_range": [
+        0.0,
+        1.0
+      ],
+      "label_shape": [
+        16
+      ],
+      "label_dtype": "int64",
+      "sample_paths": [
+        "test/1-alif/alif10.png",
+        "test/2-baa/baa10.png",
+        "test/3-taa/taa10.png",
+        "test/5-jeem/jeem10.png",
+        "test/7-khaa/khaa10.png",
+        "test/9-thal/thal102.png",
+        "test/11-zeyn/zeyn101.png",
+        "test/13-sheen/sheen10.png",
+        "test/15-dhad/dhad10.png",
+        "test/17-th_aa/thaa10.png",
+        "test/19-ghayen/ghayen10.png",
+        "test/21-ghaf/ghaf10.png",
+        "test/23-lam/lam10.png",
+        "test/25-noon/noon10.png",
+        "test/27-waw/waw1001.png",
+        "test/29-hamzah/hamzah10.png"
+      ]
+    }
+  },
+  "prepared_arrays": {
+    "format": "NumPy .npy",
+    "row_order": "Row i in each image and label array corresponds to row i of that split in the manifest.",
+    "manifest_sha256": "f9d1e350131fa62b06daeb1ee2b2c79f945ff742d27ec2c97639e5efa9ffd3da",
+    "class_map_sha256": "09d67422f484eb7097589b623e350e38b100afbd7afe7ab0b402474bfabb0391",
+    "background_check_method": "Classify the four outermost corner pixels in each original grayscale image. A pixel below 128 is dark.",
+    "verification": "Compared every exported image and label with the corresponding source PNG and manifest row. Checked that no grayscale SHA-256 hash spans retained splits.",
+    "splits": {
+      "train": {
+        "images": {
+          "path": "dataset/processed/dhad/train_images.npy",
+          "shape": [
+            25532,
+            32,
+            32,
+            1
+          ],
+          "dtype": "float32",
+          "pixel_range": [
+            0.0,
+            1.0
+          ],
+          "sha256": "003f8e054869c2176ca8077ae7a06a92b5d45f7222edf903858d39798f551c50"
+        },
+        "labels": {
+          "path": "dataset/processed/dhad/train_labels.npy",
+          "shape": [
+            25532
+          ],
+          "dtype": "int64",
+          "label_range": [
+            0,
+            28
+          ],
+          "sha256": "58e1c0ae5cf28d580f2e40ee7d3fcd0df6dafdb8620e14a334adc00329813d43"
+        },
+        "source_rows_verified": 25532,
+        "background_corner_check": {
+          "dark_corners": 0,
+          "light_corners": 25532,
+          "mixed_corners": 0
+        }
+      },
+      "val": {
+        "images": {
+          "path": "dataset/processed/dhad/val_images.npy",
+          "shape": [
+            10308,
+            32,
+            32,
+            1
+          ],
+          "dtype": "float32",
+          "pixel_range": [
+            0.0,
+            1.0
+          ],
+          "sha256": "8840fecb5253d7f8d4966f328573019f18a2563253072e8a95fc5692130744d0"
+        },
+        "labels": {
+          "path": "dataset/processed/dhad/val_labels.npy",
+          "shape": [
+            10308
+          ],
+          "dtype": "int64",
+          "label_range": [
+            0,
+            28
+          ],
+          "sha256": "a0224da7fa7be0c0a2e0238150d58a84111cf34f538eb775cb2368e8b6892a10"
+        },
+        "source_rows_verified": 10308,
+        "background_corner_check": {
+          "dark_corners": 0,
+          "light_corners": 10308,
+          "mixed_corners": 0
+        }
+      },
+      "test": {
+        "images": {
+          "path": "dataset/processed/dhad/test_images.npy",
+          "shape": [
+            10333,
+            32,
+            32,
+            1
+          ],
+          "dtype": "float32",
+          "pixel_range": [
+            0.0,
+            1.0
+          ],
+          "sha256": "0e4e6b4d542b69ffffa153dae6c3dccf720b55583b25d132df07a174db66fe3e"
+        },
+        "labels": {
+          "path": "dataset/processed/dhad/test_labels.npy",
+          "shape": [
+            10333
+          ],
+          "dtype": "int64",
+          "label_range": [
+            0,
+            28
+          ],
+          "sha256": "aed1bf41e95d57c87d06eafae190e0fb37e906d04a7884fe07ca200c4edc8e14"
+        },
+        "source_rows_verified": 10333,
+        "background_corner_check": {
+          "dark_corners": 0,
+          "light_corners": 10333,
+          "mixed_corners": 0
+        }
+      }
+    }
+  }
+}

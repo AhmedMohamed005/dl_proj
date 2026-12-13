@@ -1,0 +1,149 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "folder": "1-alif",
+      "letter": "ا"
+    },
+    {
+      "id": 1,
+      "folder": "2-baa",
+      "letter": "ب"
+    },
+    {
+      "id": 2,
+      "folder": "3-taa",
+      "letter": "ت"
+    },
+    {
+      "id": 3,
+      "folder": "4-thaa",
+      "letter": "ث"
+    },
+    {
+      "id": 4,
+      "folder": "5-jeem",
+      "letter": "ج"
+    },
+    {
+      "id": 5,
+      "folder": "6-h_aa",
+      "letter": "ح"
+    },
+    {
+      "id": 6,
+      "folder": "7-khaa",
+      "letter": "خ"
+    },
+    {
+      "id": 7,
+      "folder": "8-dal",
+      "letter": "د"
+    },
+    {
+      "id": 8,
+      "folder": "9-thal",
+      "letter": "ذ"
+    },
+    {
+      "id": 9,
+      "folder": "10-raa",
+      "letter": "ر"
+    },
+    {
+      "id": 10,
+      "folder": "11-zeyn",
+      "letter": "ز"
+    },
+    {
+      "id": 11,
+      "folder": "12-seen",
+      "letter": "س"
+    },
+    {
+      "id": 12,
+      "folder": "13-sheen",
+      "letter": "ش"
+    },
+    {
+      "id": 13,
+      "folder": "14-sad",
+      "letter": "ص"
+    },
+    {
+      "id": 14,
+      "folder": "15-dhad",
+      "letter": "ض"
+    },
+    {
+      "id": 15,
+      "folder": "16-t_aa",
+      "letter": "ط"
+    },
+    {
+      "id": 16,
+      "folder": "17-th_aa",
+      "letter": "ظ"
+    },
+    {
+      "id": 17,
+      "folder": "18-ayen",
+      "letter": "ع"
+    },
+    {
+      "id": 18,
+      "folder": "19-ghayen",
+      "letter": "غ"
+    },
+    {
+      "id": 19,
+      "folder": "20-faa",
+      "letter": "ف"
+    },
+    {
+      "id": 20,
+      "folder": "21-ghaf",
+      "letter": "ق"
+    },
+    {
+      "id": 21,
+      "folder": "22-kaf",
+      "letter": "ك"
+    },
+    {
+      "id": 22,
+      "folder": "23-lam",
+      "letter": "ل"
+    },
+    {
+      "id": 23,
+      "folder": "24-meem",
+      "letter": "م"
+    },
+    {
+      "id": 24,
+      "folder": "25-noon",
+      "letter": "ن"
+    },
+    {
+      "id": 25,
+      "folder": "26-haa",
+      "letter": "ه"
+    },
+    {
+      "id": 26,
+      "folder": "27-waw",
+      "letter": "و"
+    },
+    {
+      "id": 27,
+      "folder": "28-yaa",
+      "letter": "ي"
+    },
+    {
+      "id": 28,
+      "folder": "29-hamzah",
+      "letter": "ء"
+    }
+  ]
+}
