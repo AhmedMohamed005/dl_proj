@@ -1,0 +1,3 @@
+[submodule "dataset/Dhad"]
+	path = dataset/Dhad
+	url = https://github.com/daadturki1/Dhad.git
